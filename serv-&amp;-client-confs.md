@@ -44,3 +44,22 @@ persist-key #не помню че за
 persist-tun #не помню че за
 verb 3 # Уровень детализации логов
 ```
+
+## client
+```
+remote x.x.x.x 5352
+#resolv-retry infinite
+client
+dev tun
+ping 10
+comp-lzo no
+cipher AES-256-CBC
+proto tcp
+tls-client
+remote-cert-tls server
+ca ca.crt
+cert client5.crt
+key client5.key
+verb 3
+pull
+```
